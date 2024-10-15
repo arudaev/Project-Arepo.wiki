@@ -9,16 +9,15 @@
    - [4. API Endpoints](#4-api-endpoints)
 3. [Non-Functional Requirements](#non-functional-requirements)
 4. [Requirement Documentation](#requirement-documentation)
-5. [Review and Approval](#review-and-approval)
-6. [Conclusion](#conclusion)
+5. [Conclusion](#conclusion)
 
 ---
 
 ### Introduction
 
-The **Assistance Systems Project (AIN-B)** is focused on developing a streamlined, data-driven recommendation system integrated with a chatbot to enhance user interaction and provide personalized suggestions. Utilizing technologies such as Streamlit for the frontend, Rasa for chatbot functionality, and Scikit-Learn for machine learning models, the project aims to deliver an efficient and intuitive system within a short development timeframe.
+The **Assistance Systems Project (AIN-B)** aims to develop a streamlined, data-driven recommendation system integrated with a chatbot to enhance user interaction and provide personalized suggestions. Utilizing technologies such as Streamlit for the frontend, Rasa for chatbot functionality, and Scikit-Learn for machine learning models, the project seeks to deliver an efficient and intuitive system within a limited timeframe.
 
-This Requirements Specification Document outlines the essential functional and non-functional requirements necessary to achieve the project's objectives, ensuring clarity and alignment among all stakeholders for a successful and timely completion.
+This Requirements Specification Document outlines the essential functional and non-functional requirements necessary to achieve the project's objectives, ensuring clarity and alignment among all stakeholders for successful and timely completion.
 
 ---
 
@@ -147,7 +146,7 @@ To facilitate communication between the frontend, backend, and chatbot, the syst
 
 ### Non-Functional Requirements
 
-While the primary focus is on functional requirements, the following non-functional aspects are essential to ensure the system's effectiveness, usability, and reliability:
+To ensure the system's effectiveness, usability, and reliability, the following non-functional requirements are essential:
 
 1. **Performance**
    - The system should handle multiple users concurrently without significant performance degradation.
